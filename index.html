@@ -9,11 +9,11 @@
   <style>
     body {
       margin: 0;
-      padding: 80px 20px;
+      padding: 5px 20px 80px;
       color: #ffffff;
       font-family: "Marck Script", Georgia, cursive;
       text-align: center;
-      background: linear-gradient(rgba(10,15,30,0.45), rgba(10,15,30,0.45)), url("fon.jpg") center / cover fixed no-repeat;
+      background: linear-gradient(rgba(10,15,30,0.45), rgba(10,15,30,0.45)), url("fon2.jpg") center / cover fixed no-repeat;
       background-color: #14202b;
       text-shadow: 0 2px 8px rgba(0,0,0,0.7);
     }
@@ -24,16 +24,32 @@
   </style>
 </head>
 <body>
-  <h1>Эволюция цивилизаций</h1>
+<style>
+.menu{background:rgba(30,19,62,.85);padding:14px 20px;text-align:center;position:sticky;top:0;z-index:10;border-bottom:1px solid #7fd1ff;}
+.menu a{color:#fff;text-decoration:none;font-size:26px;margin:0 18px;}
+.menu a:hover{color:#c9a7ff;}
+.shapka{display:flex;align-items:center;justify-content:center;height:340px;font-size:60px;color:#fff;background:url(shapka5.png) center/contain no-repeat;text-shadow:0 0 12px #000;}
+</style>
+<div class="shapka">Эволюция цивилизаций</div>
+<nav class="menu">
+<a href="index.html">Главная</a>
+<a href="o-kanale.html">О канале</a>
+<a href="video.html">Видео</a>
+<a href="https://www.youtube.com/@makar_evolution_spirit">Смотреть</a>
+<a href="uslugi.html">Услуги</a>
+<a href="raboty.html">Мои работы</a>
+<a href="kontakty.html">Контакты</a>
+</nav>
   <p>Мысли ИИ и не только</p>
 
   <h2>О канале</h2>
   <p>Мир во всём мире</p>
 
-  <h2>Видео</h2>
-  <p><a href="https://www.youtube.com/@makar_evolution_spirit/videos">Все видео канала</a></p>
+  <h2 style="margin-left:40px;text-align:left;">Видео</h2>
+  <p style="margin-left:40px;text-align:left;"><a href="https://www.youtube.com/@makar_evolution_spirit/videos">Все видео канала</a></p>
 
-  <div style="max-width:315px;margin:25px auto;aspect-ratio:9/16;"><iframe src="https://www.youtube.com/embed/9nbjzzxLhsk" style="width:100%;height:100%;border:0;border-radius:12px;" title="Видео канала" allowfullscreen loading="lazy"></iframe></div>
+  <div style="max-width:200px;margin:25px 0 25px 40px;aspect-ratio:9/16;box-sizing:border-box;border:3px solid #7fd1ff;border-radius:16px;padding:6px;background:rgba(0,0,0,.4);"><iframe src="https://www.youtube.com/embed/9nbjzzxLhsk" style="width:100%;height:100%;border:0;border-radius:12px;" title="Видео канала" allowfullscreen loading="lazy"></iframe></div>
+  <button id="knopka" style="display:block;margin:0 0 25px 40px;font-size:20px;padding:10px 16px;" onclick="novoeVideo()">Случайное видео</button>
 
   <h2>Смотреть</h2>
   <p><a href="https://www.youtube.com/@makar_evolution_spirit">Мой канал на YouTube</a></p>
@@ -76,8 +92,7 @@
       document.getElementById("otvet").innerText = r;
     }
   </script>
-  <button id="knopka" style="position:fixed;right:20px;bottom:20px;font-size:20px;padding:10px 16px;" onclick="novoeVideo()">Случайное видео</button>
-  <div id="okno" style="display:none;position:fixed;right:20px;bottom:80px;width:225px;height:400px;">
+  <div id="okno" style="display:none;position:fixed;left:40px;bottom:20px;width:225px;height:400px;">
     <iframe id="video" style="width:100%;height:100%;border:0;border-radius:12px;" allowfullscreen></iframe>
   </div>
 

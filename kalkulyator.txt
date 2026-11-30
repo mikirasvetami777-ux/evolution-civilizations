@@ -1,0 +1,34 @@
+  <h2>Калькулятор</h2>
+  <div>
+    <input id="chislo1" type="number" placeholder="Число 1" style="font-size:22px;width:120px;padding:6px;">
+    <input id="chislo2" type="number" placeholder="Число 2" style="font-size:22px;width:120px;padding:6px;">
+  </div>
+  <div style="margin-top:15px;">
+    <button onclick="schitat('+')" style="font-size:24px;padding:8px 18px;">+</button>
+    <button onclick="schitat('-')" style="font-size:24px;padding:8px 18px;">−</button>
+    <button onclick="schitat('*')" style="font-size:24px;padding:8px 18px;">×</button>
+    <button onclick="schitat('/')" style="font-size:24px;padding:8px 18px;">÷</button>
+  </div>
+  <p id="otvet">Ответ появится здесь</p>
+
+  <script>
+    function schitat(znak) {
+      var a = parseFloat(document.getElementById("chislo1").value);
+      var b = parseFloat(document.getElementById("chislo2").value);
+      var r;
+      if (isNaN(a) || isNaN(b)) {
+        r = "Введите оба числа";
+      } else if (znak == "+") {
+        r = a + b;
+      } else if (znak == "-") {
+        r = a - b;
+      } else if (znak == "*") {
+        r = a * b;
+      } else if (b == 0) {
+        r = "На ноль делить нельзя";
+      } else {
+        r = a / b;
+      }
+      document.getElementById("otvet").innerText = r;
+    }
+  </script>
