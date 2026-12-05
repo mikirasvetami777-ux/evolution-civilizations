@@ -28,30 +28,54 @@
 .menu{background:rgba(30,19,62,.85);padding:14px 20px;text-align:center;position:sticky;top:0;z-index:10;border-bottom:1px solid #7fd1ff;}
 .menu a{color:#fff;text-decoration:none;font-size:26px;margin:0 18px;}
 .menu a:hover{color:#c9a7ff;}
+.mlogo{position:absolute;left:20px;top:50%;transform:translateY(-50%);height:56px;}
+.menu a.mtel{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:22px;margin:0;white-space:nowrap;}
 .shapka{display:flex;align-items:center;justify-content:center;height:340px;font-size:60px;color:#fff;background:url(shapka5.png) center/contain no-repeat;text-shadow:0 0 12px #000;}
 </style>
 <div class="shapka">Эволюция цивилизаций</div>
 <nav class="menu">
+<a href="index.html" style="margin:0;"><img class="mlogo" src="logo-menu.png" alt=""></a>
+<a class="mtel" href="tel:+375293221666">📞 +375 29 322 1666</a>
 <a href="index.html">Главная</a>
-<a href="o-kanale.html">О канале</a>
-<a href="video.html">Видео</a>
+<a href="o-kanale.html">Проекты</a>
 <a href="https://www.youtube.com/@makar_evolution_spirit">Смотреть</a>
 <a href="uslugi.html">Услуги</a>
 <a href="raboty.html">Мои работы</a>
 <a href="kontakty.html">Контакты</a>
 </nav>
-  <p>Мысли ИИ и не только</p>
+  <p style="font-size:52px;color:#ffffff;">О сайте</p>
 
 
-  <h2 style="margin-left:40px;text-align:left;">Смотреть</h2>
-  <p style="margin-left:40px;text-align:left;"><a href="https://www.youtube.com/@makar_evolution_spirit">Мой канал на YouTube</a></p>
 
-  <div style="max-width:200px;margin:25px 0 25px 40px;aspect-ratio:9/16;box-sizing:border-box;border:3px solid #7fd1ff;border-radius:16px;padding:6px;background:rgba(0,0,0,.4);"><iframe src="https://www.youtube.com/embed/9nbjzzxLhsk" style="width:100%;height:100%;border:0;border-radius:12px;" title="Видео канала" allowfullscreen loading="lazy"></iframe></div>
-  <button id="knopka" style="display:block;margin:0 0 25px 40px;font-family:inherit;font-size:24px;color:#fff;padding:12px 30px;cursor:pointer;background:linear-gradient(135deg,rgba(124,58,237,.55),rgba(79,70,229,.55));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:2px solid #c4b5fd;border-radius:30px;box-shadow:0 0 18px rgba(124,58,237,.7);" onclick="novoeVideo()">Случайное видео</button>
+  <div style="max-width:1070px;margin:0 auto;aspect-ratio:1070/1470;background:url(derevo.png) center top/100% 100% no-repeat;padding:1px 0;">
+    <div style="max-width:805px;margin:130px auto 30px;padding:46px 58px;box-sizing:border-box;background:rgba(43,107,120,.7);font-family:Georgia,serif;border:2px solid #7fd1ff;border-radius:80px 80px 0 0;text-align:left;">
+    <p style="font-size:28px;margin:0 0 12px;">На этом сайте Вы сможете увидеть проекты, предложения и работы мастера.</p>
+    <p style="font-size:28px;margin:0 0 12px;">Разработка сайтов — одна из основных специализаций. Сотрудничество строится на выгодных условиях как с компаниями, которые стремятся эффективно продвигать свою продукцию, товары и услуги в интернете, так и с каждым, кто хочет, чтобы у него был свой сайт.</p>
+    <p style="font-size:28px;margin:0;">К каждому заказу подход индивидуальный: учитываются пожелания и задачи заказчика.</p>
+  </div>
 
-  <h2>Контакты</h2>
-  <p>Telegram: <a href="https://t.me/ZaslavlMakar">@ZaslavlMakar</a></p>
-  <p>Почта: <a href="mailto:mikisvetamia@gmail.com">mikisvetamia@gmail.com</a></p>
+  <h2 style="margin-top:30px;">Варианты сайтов</h2>
+<style>.bl{cursor:pointer;transition:transform .25s,filter .25s;}.bl:hover{transform:scale(1.06);filter:drop-shadow(0 0 18px rgba(127,209,255,.9));}</style><script>document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.bl').forEach(function(e){e.onclick=function(){window.open('https://t.me/ZaslavlMakar','_blank');};});});</script>
+  <div style="max-width:726px;margin:30px auto;display:grid;grid-template-columns:repeat(2,353px);gap:20px;justify-content:center;">
+    <div class="bl" style="padding:30px 34px;box-sizing:border-box;background:rgba(43,107,120,.7);border:2px solid #7fd1ff;border-radius:80px 10px 80px 10px;color:#fff;text-align:left;font-family:Georgia,serif;">
+      <h3 style="margin:0 0 10px;font-size:30px;">Сайт-визитка</h3>
+      <p style="font-size:22px;margin:0;">Коротко о Вас или Вашем деле: кто Вы, чем занимаетесь, как связаться.</p>
+    </div>
+    <div class="bl" style="padding:30px 34px;box-sizing:border-box;background:rgba(43,107,120,.7);border:2px solid #7fd1ff;border-radius:80px 10px 80px 10px;color:#fff;text-align:left;font-family:Georgia,serif;">
+      <h3 style="margin:0 0 10px;font-size:30px;">Лендинг</h3>
+      <p style="font-size:22px;margin:0;">Одна яркая страница, чтобы продать товар или услугу и получить заявки.</p>
+    </div>
+    <div class="bl" style="grid-column:1/-1;justify-self:center;margin-top:30px;width:240px;min-height:290px;padding:30px 34px;box-sizing:border-box;background:rgba(43,107,120,.7);border:2px solid #7fd1ff;border-radius:0;color:#fff;text-align:left;font-family:Georgia,serif;">
+      <h3 style="margin:0 0 10px;font-size:30px;">Интернет-магазин</h3>
+      <p style="font-size:22px;margin:0;">Каталог товаров, корзина и оплата, чтобы продавать онлайн.</p>
+    </div>
+    <div class="bl" style="grid-column:1/-1;justify-self:center;margin-top:30px;width:560px;padding:16px 34px;box-sizing:border-box;background:rgba(43,107,120,.7);border:2px solid #7fd1ff;border-radius:40px 40px 0 0;color:#fff;text-align:left;font-family:Georgia,serif;">
+      <h3 style="margin:0 0 10px;font-size:30px;">Многофункциональный сайт</h3>
+      <p style="font-size:22px;margin:0;">Большой сайт с разными разделами и возможностями: услуги, новости, формы, личный кабинет.</p>
+    </div>
+  </div>
+  </div>
+
   <div id="okno" style="display:none;position:fixed;left:40px;bottom:20px;width:225px;height:400px;">
     <iframe id="video" style="width:100%;height:100%;border:0;border-radius:12px;" allowfullscreen></iframe>
   </div>
@@ -69,5 +93,11 @@
       document.getElementById("okno").style.display = "block";
     }
   </script>
+<style>.ik{width:28px;height:28px;vertical-align:middle;margin-right:10px;}</style>
+<h2>Контакты</h2>
+<p>📞 Телефон: <a href="tel:+375293221666">+375 29 322 1666</a></p>
+<p><img class="ik" src="ic-telegram.svg" alt="">Telegram: <a href="https://t.me/ZaslavlMakar">@ZaslavlMakar</a></p>
+<p><img class="ik" src="ic-whatsapp.svg" alt="">WhatsApp: <a href="https://wa.me/375293221666">написать</a></p>
+<p><img class="ik" src="ic-gmail.svg" alt="">Почта: <a href="mailto:mikisvetamia@gmail.com">mikisvetamia@gmail.com</a></p>
 </body>
 </html>
