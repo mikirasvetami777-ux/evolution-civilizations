@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mikirasvetami777-ux.github.io/evolution-civilizations/sitemap.xml
