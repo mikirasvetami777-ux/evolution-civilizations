@@ -9,7 +9,7 @@ ET.register_namespace("", NAMESPACE)
 root = ET.Element(f"{{{NAMESPACE}}}urlset")
 
 for page in sorted(Path(".").glob("*.html")):
-    if page.name.startswith("google"):
+    if page.name.startswith(("google", "yandex")):
         continue
     if page.name == "index.html":
         address = BASE_URL
