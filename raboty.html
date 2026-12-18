@@ -33,7 +33,20 @@ p{font-size:26px;}
 /* tekst-skryt */
 .karta h3,.karta p{display:none!important;}
 .karta .knop{position:relative;top:60px;}
-.karta{position:relative!important;overflow:hidden!important;}.karta-shapka{position:absolute!important;top:0;left:0;width:100%!important;height:100%!important;object-fit:cover;margin:0!important;border-radius:0!important;-webkit-mask-image:none!important;mask-image:none!important;}.karta .knop{position:absolute!important;top:auto!important;bottom:40px;left:50%;transform:translateX(-50%);z-index:2;}</style>
+.karta{position:relative!important;overflow:hidden!important;}.karta-shapka{position:absolute!important;top:0;left:0;width:100%!important;height:100%!important;object-fit:cover;margin:0!important;border-radius:0!important;-webkit-mask-image:none!important;mask-image:none!important;}.karta .knop{position:absolute!important;top:auto!important;bottom:40px;left:50%;transform:translateX(-50%);z-index:2;}/* shariki-pos */
+.karta{aspect-ratio:2802/1778!important;}
+.karta-shapka{left:0!important;top:0!important;width:100%!important;height:100%!important;object-fit:fill!important;}
+/* karta-adres */
+.karta{cursor:pointer!important;transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;}
+.karta:hover{transform:translateY(-6px);box-shadow:0 0 28px 4px rgba(127,209,255,.7);border-color:#b8e6ff;}
+.karta-adres{position:absolute;top:50%;left:50%;transform:translate(-200%,-50%);opacity:0;white-space:nowrap;font-size:46px;font-weight:bold;color:#a855f7;padding:14px 34px;border-radius:40px;transition:transform .6s ease,opacity .6s ease,background .3s ease;z-index:3;pointer-events:none;}
+.karta:hover .karta-adres{transform:translate(-50%,-50%);opacity:1;pointer-events:auto;}
+.karta:hover .karta-adres:hover{transform:translate(-50%,-50%) scale(1.15);background:rgba(255,255,255,.66);}
+/* karta-elka */
+.karta.karta-elka{aspect-ratio:1200/767!important;}
+.karta-elka .karta-adres{color:#d02090;}
+.karta-elka .karta-adres{top:calc(50% - 27px);}
+</style>
 </head>
 <body>
 <div class="shapka">Эволюция цивилизаций</div>
@@ -47,6 +60,10 @@ p{font-size:26px;}
 </nav>
 <h2>Мои работы</h2>
 <p>Примеры сайтов, которые я делаю на заказ</p>
+
+<a class="karta" href="https://mikirasvetami777-ux.github.io/gelievye-shary/" target="_blank"><img class="karta-shapka" src="gelievye-shariki.webp" alt="Гелевые шарики"><div class="karta-adres">mikirasvetami777-ux.github.io/gelievye-shary</div></a>
+
+<a class="karta karta-elka" href="https://mikirasvetami777-ux.github.io/elka_tuya_i_sosna/" target="_blank"><img class="karta-shapka" src="elka-shapka.jpg" alt="Ёлка, туя и сосна"><div class="karta-adres">mikirasvetami777-ux.github.io/elka_tuya_i_sosna</div></a>
 
 </body>
 </html>

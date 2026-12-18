@@ -46,22 +46,54 @@
 .card p{font-size:24px;}
 </style>
 <h2>Услуги</h2>
+<style>
+.karusel{position:relative;display:flow-root;margin:40px -20px;}
+.okno{overflow:hidden;padding:30px 0;margin:-30px 0;}
+.dorozhka{display:flex;gap:35px;width:max-content;}
+.dorozhka>a{flex:0 0 364px;display:block;transition:opacity .25s ease;}
+.dorozhka .pl{width:364px!important;height:364px!important;padding:51px!important;}
+.dorozhka .pl h3{font-size:28px!important;}
+.dorozhka .pl p{font-size:19.3px!important;}
+.strelka{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:48px;height:48px;border-radius:50%;border:2px solid #7fd1ff;background:rgba(30,19,62,.75);color:#fff;font-size:36px;line-height:1;cursor:pointer;padding:0 0 5px;}
+#vlevo{left:4px;}
+#vpravo{right:4px;}
+.strelka:hover{background:rgba(124,58,237,.7);box-shadow:0 0 16px rgba(127,209,255,.8);}
+</style>
 <style>.pl{cursor:pointer;transition:transform .25s,filter .25s;}.pl:hover{transform:scale(1.07);filter:drop-shadow(0 0 18px rgba(127,209,255,.9));}</style>
-<div style="max-width:800px;margin:40px auto;display:grid;grid-template-columns:repeat(auto-fit,340px);justify-content:center;gap:40px;">
+<div class="karusel"><button class="strelka" id="vlevo" aria-label="Назад">&#8249;</button><div class="okno"><div class="dorozhka" id="dorozhka">
 <a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener" style="display:block;text-decoration:none;"><div class="pl" style="width:340px;height:340px;box-sizing:border-box;padding:48px;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:Georgia,serif;background:url(planeta1.png) center/contain no-repeat;text-shadow:0 0 6px #000,0 0 14px #000;"><h3 style="margin:0 0 8px;font-size:26px;">Сайт-визитка</h3><p style="font-size:18px;margin:0;">Коротко о Вас или Вашем деле: кто Вы, чем занимаетесь, как связаться.</p></div></a>
 <a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener" style="display:block;text-decoration:none;"><div class="pl" style="width:340px;height:340px;box-sizing:border-box;padding:48px;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:Georgia,serif;background:url(planeta2.png) center/contain no-repeat;text-shadow:0 0 6px #000,0 0 14px #000;"><h3 style="margin:0 0 8px;font-size:26px;">Лендинг</h3><p style="font-size:18px;margin:0;">Одна яркая страница, чтобы продать товар или услугу и получить заявки.</p></div></a>
 <a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener" style="display:block;text-decoration:none;"><div class="pl" style="width:340px;height:340px;box-sizing:border-box;padding:48px;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:Georgia,serif;background:url(planeta3.png) center/contain no-repeat;text-shadow:0 0 6px #000,0 0 14px #000;"><h3 style="margin:0 0 8px;font-size:26px;">Интернет-магазин</h3><p style="font-size:18px;margin:0;">Каталог товаров, корзина и оплата, чтобы продавать онлайн.</p></div></a>
 <a href="https://t.me/ZaslavlMakar" target="_blank" rel="noopener" style="display:block;text-decoration:none;"><div class="pl" style="width:340px;height:340px;box-sizing:border-box;padding:48px;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:Georgia,serif;background:url(planeta4.png) center/contain no-repeat;text-shadow:0 0 6px #000,0 0 14px #000;"><h3 style="margin:0 0 8px;font-size:26px;">Много&shy;функцио&shy;нальный сайт</h3><p style="font-size:18px;margin:0;">Большой сайт с разными разделами: услуги, новости, формы, личный кабинет.</p></div></a>
-</div>
+</div></div><button class="strelka" id="vpravo" aria-label="Вперёд">&#8250;</button></div>
 <div class="cards">
-<div class="card">
-<h3>Как это работает</h3>
-<p>Вы выбираете подходящий вариант сайта и оформляете заказ. Мы разрабатываем сайт под Ваши задачи и показываем результат, чтобы при необходимости внести правки. Затем выкладываем его в интернет, и он открывается с компьютера, телефона, планшета и любого другого устройства.</p>
-</div>
 <div class="card">
 <h3>Как заказать</h3>
 <p>Напишите в Telegram, WhatsApp или на почту: всё на странице <a href="kontakty.html">Контакты</a>.</p>
 </div>
 </div>
+<script>
+(function(){
+var d=document.getElementById("dorozhka"),okno=d.parentNode,zanyato=false,T=500,G=35;
+var k=d.lastElementChild;d.insertBefore(k,d.firstElementChild);d.appendChild(k.cloneNode(true));
+function W(){return d.children[1].offsetWidth;}
+function shag(){return W()+G;}
+function n(){return Math.max(1,Math.min(3,Math.floor((okno.clientWidth-100+G)/shag())));}
+function M(){return (okno.clientWidth-(n()*W()+(n()-1)*G))/2;}
+function baza(){return M()-shag();}
+function pokaz(dvizhenie){var c=d.children,m=n();for(var i=0;i<c.length;i++){c[i].style.opacity=(i>=1&&(dvizhenie||i<=m))?1:0;}}
+function gotovo(){d.style.transition="none";d.style.transform="translateX("+baza()+"px)";pokaz(false);}
+function dvig(el,x){el.style.transition="transform "+T+"ms ease, opacity .25s ease";el.style.transform="translateX("+x+"px)";}
+function nachalo(el,x){el.style.transition="none";el.style.opacity="1";el.style.transform="translateX("+x+"px)";}
+function ochistka(out,inc){out.style.transition="none";out.style.opacity="0";out.style.transform="";inc.style.transition="none";inc.style.transform="";void d.offsetWidth;out.style.transition="";inc.style.transition="";}
+function vpered(){if(zanyato)return;zanyato=true;var m=n(),El=Math.max(0,M()-G)+2,Er=Math.max(0,okno.clientWidth-(M()+m*shag()))+2;var out=d.children[1],inc=d.children[m+1];pokaz(true);nachalo(inc,Er);void d.offsetWidth;d.style.transition="transform "+T+"ms ease";d.style.transform="translateX("+(baza()-shag())+"px)";dvig(out,-El);dvig(inc,0);setTimeout(function(){var kl=out.cloneNode(true);kl.style.transform="";kl.style.transition="";kl.style.opacity="0";ochistka(out,inc);d.removeChild(d.firstElementChild);d.appendChild(kl);gotovo();zanyato=false;},T);}
+function nazad(){if(zanyato)return;zanyato=true;var m=n(),El=Math.max(0,M()-G)+2,Er=Math.max(0,okno.clientWidth-(M()+m*shag()))+2;var kl=d.children[3].cloneNode(true);kl.style.opacity="0";d.insertBefore(kl,d.firstElementChild);d.removeChild(d.lastElementChild);d.style.transition="none";d.style.transform="translateX("+(baza()-shag())+"px)";var inc=d.children[1],out=d.children[m+1];pokaz(true);nachalo(inc,-El);void d.offsetWidth;d.style.transition="transform "+T+"ms ease";d.style.transform="translateX("+baza()+"px)";dvig(inc,0);dvig(out,Er);setTimeout(function(){ochistka(out,inc);pokaz(false);zanyato=false;},T);}
+document.getElementById("vpravo").onclick=vpered;
+document.getElementById("vlevo").onclick=nazad;
+window.addEventListener("resize",gotovo);
+window.addEventListener("load",gotovo);
+gotovo();
+})();
+</script>
 </body>
 </html>
