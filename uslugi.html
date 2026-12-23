@@ -36,7 +36,7 @@
 <a href="o-kanale.html">Проекты</a>
 <a href="https://www.youtube.com/@makar_evolution_spirit">Смотреть</a>
 <a href="uslugi.html">Услуги</a>
-<a href="raboty.html">Мои работы</a>
+<a href="raboty.html">Портфолио</a>
 <a href="kontakty.html">Контакты</a>
 </nav>
 <style>
@@ -81,19 +81,47 @@ function shag(){return W()+G;}
 function n(){return Math.max(1,Math.min(3,Math.floor((okno.clientWidth-100+G)/shag())));}
 function M(){return (okno.clientWidth-(n()*W()+(n()-1)*G))/2;}
 function baza(){return M()-shag();}
-function pokaz(dvizhenie){var c=d.children,m=n();for(var i=0;i<c.length;i++){c[i].style.opacity=(i>=1&&(dvizhenie||i<=m))?1:0;}}
+function pokaz(dvizhenie){var c=d.children,m=n();for(var i=0;i<c.length;i++){c[i].style.opacity=(i>=1&&i<=m+(dvizhenie?1:0))?1:0;}}
 function gotovo(){d.style.transition="none";d.style.transform="translateX("+baza()+"px)";pokaz(false);}
 function dvig(el,x){el.style.transition="transform "+T+"ms ease, opacity .25s ease";el.style.transform="translateX("+x+"px)";}
 function nachalo(el,x){el.style.transition="none";el.style.opacity="1";el.style.transform="translateX("+x+"px)";}
 function ochistka(out,inc){out.style.transition="none";out.style.opacity="0";out.style.transform="";inc.style.transition="none";inc.style.transform="";void d.offsetWidth;out.style.transition="";inc.style.transition="";}
 function vpered(){if(zanyato)return;zanyato=true;var m=n(),El=Math.max(0,M()-G)+2,Er=Math.max(0,okno.clientWidth-(M()+m*shag()))+2;var out=d.children[1],inc=d.children[m+1];pokaz(true);nachalo(inc,Er);void d.offsetWidth;d.style.transition="transform "+T+"ms ease";d.style.transform="translateX("+(baza()-shag())+"px)";dvig(out,-El);dvig(inc,0);setTimeout(function(){var kl=out.cloneNode(true);kl.style.transform="";kl.style.transition="";kl.style.opacity="0";ochistka(out,inc);d.removeChild(d.firstElementChild);d.appendChild(kl);gotovo();zanyato=false;},T);}
 function nazad(){if(zanyato)return;zanyato=true;var m=n(),El=Math.max(0,M()-G)+2,Er=Math.max(0,okno.clientWidth-(M()+m*shag()))+2;var kl=d.children[3].cloneNode(true);kl.style.opacity="0";d.insertBefore(kl,d.firstElementChild);d.removeChild(d.lastElementChild);d.style.transition="none";d.style.transform="translateX("+(baza()-shag())+"px)";var inc=d.children[1],out=d.children[m+1];pokaz(true);nachalo(inc,-El);void d.offsetWidth;d.style.transition="transform "+T+"ms ease";d.style.transform="translateX("+baza()+"px)";dvig(inc,0);dvig(out,Er);setTimeout(function(){ochistka(out,inc);pokaz(false);zanyato=false;},T);}
-document.getElementById("vpravo").onclick=vpered;
-document.getElementById("vlevo").onclick=nazad;
+document.getElementById("vpravo").onclick=nazad;
+document.getElementById("vlevo").onclick=vpered;
 window.addEventListener("resize",gotovo);
 window.addEventListener("load",gotovo);
 gotovo();
 })();
 </script>
+<style id="mobile">
+@media (max-width:1100px){
+.menu .mlogo,.menu a.mtel{position:static;transform:none;}
+.menu a.mtel{display:inline-block;margin:0 10px;}
+.menu .mlogo{vertical-align:middle;height:44px;}
+}
+@media (max-width:760px){
+body{padding:5px 12px 60px!important;background-attachment:scroll!important;}
+h1{font-size:38px!important;}h2{font-size:30px!important;margin-top:36px!important;}p{font-size:21px!important;}
+.shapka{height:auto!important;aspect-ratio:2.4;font-size:34px!important;}
+.menu{position:static!important;padding:10px 4px!important;}
+.menu a{display:inline-block;font-size:20px!important;margin:4px 8px!important;}
+div[style*="repeat(2,353px)"]{grid-template-columns:minmax(0,353px)!important;}
+.dorozhka>a{flex-basis:280px!important;}
+.dorozhka .pl{width:280px!important;height:280px!important;padding:30px!important;}
+.dorozhka .pl h3{font-size:22px!important;}.dorozhka .pl p{font-size:16px!important;}
+div[style*="width:560px"]{width:100%!important;box-sizing:border-box;}
+.karusel{margin:40px -12px!important;}
+img,video,iframe{max-width:100%;}
+}
+</style>
+<style id="planshet">
+@media (min-width:761px) and (max-width:1100px){
+.dorozhka>a{flex-basis:300px!important;}
+.dorozhka .pl{width:300px!important;height:300px!important;padding:36px!important;}
+.dorozhka .pl h3{font-size:24px!important;}.dorozhka .pl p{font-size:17px!important;}
+}
+</style>
 </body>
 </html>
